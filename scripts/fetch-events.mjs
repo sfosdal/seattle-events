@@ -417,7 +417,6 @@ await build({
   feedUrl: 'https://seattle.here.events/events.json',
   archiveUrl: 'https://raw.githubusercontent.com/sfosdal/seattle-events/archive/events-archive.json',
   // the sold-out checker runs for lqa-events only, so the counts are lqa's file as its last run committed it
-  soldoutUrl: 'https://raw.githubusercontent.com/sfosdal/lqa-events/main/scripts/data/soldout.json',
   church: false,
   // Dedicated per-venue sources run first (better times and ticket links): the Ticketmaster venues (city.js `tm`), in
   // the city's order, the venues' own calendars (city.js `feed`), then the readers above. Every venue is read from
