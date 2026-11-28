@@ -16726,6 +16726,387 @@
    "time": "17:00",
    "url": "https://www.stgpresents.org/events/broadway-inclusion-program-kerry-hall-disneys-beauty-and-the-beast/",
    "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43759"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-11-27",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Zaniac Comedy Show",
+   "date": "2026-11-27",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-zaniac-comedy-show-x47883",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-11-27",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "14:46:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "15:54:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-11-27",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "14:51:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-11-27",
+   "time": "13:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "15:09:00"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-27",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-27",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51743"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-11-27",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Holiday Harmony POP",
+   "date": "2026-11-27",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-holiday-harmony-pop",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: DJ Fishlure",
+   "date": "2026-11-27",
+   "time": "15:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-dj-fishlure",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-11-27",
+   "time": "16:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:48:00"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "Hen",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/hen",
+   "movie": true,
+   "end": "18:36:00"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-11-27",
+   "time": "17:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51744"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Symetra Movie Nights at Winterfest: The Polar Express",
+   "date": "2026-11-27",
+   "time": "18:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/symetra-movie-nights-at-winterfest-the-polar-express",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "RIIO w/ Nathan Nzanga • Faby • Perreo Boys • Goldie Stacs • Rocko y Dayan • Angelica René",
+   "date": "2026-11-27",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/riio-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "The Amity Affliction with blessthefall, Orthodox, and Buried in Spring",
+   "date": "2026-11-27",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1516625/the-amity-affliction-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "The Paperboys – 19th Annual Thanksgiving Weekend Meltdown",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://thetripledoor.net/event/6530907/759097650/the-paperboys-19th-annual-thanksgiving-weekend-meltdown",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Yamandu Costa",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/yamandu-costa/",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Y2K Divas of Country Tribute",
+   "date": "2026-11-27",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/188548551/y2k-divas-of-country-tribute",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Preview Performance",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47370",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-11-27",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Haight St. / 3rdOnPike / Built to Break",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/haight-st-3rdonpike-built-to-break-27-nov",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Grover, Sean Atkins, Northern Echo, Lawn Darts",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ae012fe74755e0001c959f6",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Cascade Cody & The Warshington Apples x The Wayside x Matney Cook",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://app.opendate.io/e/cascade-cody-the-warshington-apples-x-the-wayside-x-matney-cook-november-27-2026-779368",
+   "type": "concert"
+  },
+  {
+   "venue": "Emerald Queen Casino",
+   "title": "Chỉ Một Đêm Duy Nhất Concert",
+   "date": "2026-11-27",
+   "time": "20:00",
+   "url": "https://www.emeraldqueen.com/vietnamese-concert/",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-11-27-2026/event/0F0064FDB1719934",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:55:20.614Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Haley Heynderickx",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/haley-heynderickx-seattle-washington-11-27-2026/event/0F00652F915952A2",
+   "type": "concert",
+   "tickets": {
+    "box": 78,
+    "resale": 17,
+    "checked": "2026-11-27T23:09:41.039Z",
+    "from": 43
+   }
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Thankful Dead",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "Emerald Queen Casino",
+   "title": "Chi Mot Dem Duy Nhat: One Night Only",
+   "date": "2026-11-27",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/chi-mot-dem-duy-nhat-one-tacoma-washington-11-27-2026/event/0F006539CAC9DBF1",
+   "age21": true,
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Nite Wave present: The Cure, Depeche Mode & New Order Tribute Night",
+   "date": "2026-11-27",
+   "time": "20:45:00",
+   "url": "https://www.ticketweb.com/event/nite-wave-present-the-cure-the-crocodile-tickets/14866603",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T16:05:07.728Z",
+    "from": 39.92
+   }
+  },
+  {
+   "venue": "Neumos",
+   "title": "Mamma Mia - Seattle's Best 70's Dance Night",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://www.neumos.com/events/detail/mamma-mia-seattles-best-70s-dance-night-tickets-1681847",
+   "type": "concert"
+  },
+  {
+   "venue": "The Shop",
+   "title": "Alison Wonderland at Exit 206",
+   "date": "2026-11-27",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6acec879914a2c0001538f35",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Promiscuous - A 2000's Club Bangers Throwbacks Party",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/promiscuous-a-2000s-chop-suey-tickets/14404734",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T00:54:50.055Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Mad Meow Music & Clock-Out Lounge Present: 3rd Annual Blackie Friday feat Blackie (A Tribute To Blondie), Cheap Scenery (vintage punk tribute)",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mad-meow-music-clock-clock-out-lounge-tickets/14381724",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-26T00:54:52.045Z",
+    "from": 25.18
+   }
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "DENNETT with Kuroneko",
+   "date": "2026-11-27",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1566275/dennett-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-1997645057141",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "Feed Me",
+   "date": "2026-11-27",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/feed-me-tickets-1990146551910",
+   "type": "concert"
   }
  ]
 }
