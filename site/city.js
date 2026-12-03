@@ -914,6 +914,17 @@
       url: 'https://babaobscura.com/schedule',
       icon: 'marks/venues/babaobscura.com.png',
     },
+    'Seattle SantaCon': {
+      geo: [47.6017, -122.3343],
+      capacity: 2000,
+      festival: true,
+      type: 'community',
+      cssVar: '--v-santacon',
+      color: '#ff9aa8',
+      url: 'https://seattlesantacon.org/',
+      feed: { kind: 'linked', url: 'https://seattlesantacon.org/', match: /eventbrite\.com\/e\/seattle-santacon/, max: 2, weekly: true },
+      icon: 'marks/venues/seattlesantacon.org.png',
+    },
     'Capitol Hill Block Party': {
       geo: [47.6142, -122.3185], // placed by hand
       capacity: 30000,
@@ -1009,7 +1020,7 @@
   // The usual view: every room on but the campus museums, the cinema, the
   // Convention Center, the zoo, the park service and the two neighbourhood
   // catch-alls — the reader is looking for a show, not a lecture series.
-  var DEFAULT_ON = ['Climate Pledge Arena', 'Seattle Center', 'McCaw Hall', 'Seattle Rep', 'Cornish Playhouse', 'The Vera Project', 'On the Boards', 'T-Mobile Park', 'Lumen Field', 'Husky Stadium', 'Paramount Theatre', 'Showbox at the Market', 'Showbox SoDo', 'The Crocodile', 'Baba Yaga', 'Axis Pioneer Square', 'Central Saloon', 'Seattle Jazz Fellowship', 'Trinity Nightclub', 'Nordo', 'Occidental Square', 'Owl \'n Thistle', 'WAMU Theater', 'Waterfront Park', 'Neptune Theatre', 'Moore Theatre', 'Benaroya Hall', '5th Avenue Theatre', 'ACT Theatre', 'Taproot Theatre', 'Triple Door', 'Jazz Alley', 'Meany Center', 'Town Hall Seattle', 'Alaska Airlines Arena', 'Neumos', 'Barboza', 'Chop Suey', 'Clock-Out Lounge', 'Royal Room', 'El Corazon', 'Nectar Lounge', 'Tractor Tavern', 'Sunset Tavern', 'Substation', 'Fremont Abbey', 'Hidden Hall', 'Rabbit Box', 'Ballard Homestead', 'Tacoma Dome', 'White River Amphitheatre', 'accesso ShoWare Center', 'Chateau Ste. Michelle', 'Muckleshoot Casino', 'Emerald Queen Casino', 'Bumbershoot', 'Northwest Folklife', 'PrideFest', 'Baba Obscura', 'The Rendezvous', 'The Black Lodge', 'The Shop', 'Belltown Yacht Club', 'Quality Flea Center', 'queer/bar', 'Victory Hall'];
+  var DEFAULT_ON = ['Climate Pledge Arena', 'Seattle Center', 'McCaw Hall', 'Seattle Rep', 'Cornish Playhouse', 'The Vera Project', 'On the Boards', 'T-Mobile Park', 'Lumen Field', 'Husky Stadium', 'Paramount Theatre', 'Showbox at the Market', 'Showbox SoDo', 'The Crocodile', 'Baba Yaga', 'Axis Pioneer Square', 'Central Saloon', 'Seattle Jazz Fellowship', 'Trinity Nightclub', 'Nordo', 'Occidental Square', 'Owl \'n Thistle', 'WAMU Theater', 'Waterfront Park', 'Neptune Theatre', 'Moore Theatre', 'Benaroya Hall', '5th Avenue Theatre', 'ACT Theatre', 'Taproot Theatre', 'Triple Door', 'Jazz Alley', 'Meany Center', 'Town Hall Seattle', 'Alaska Airlines Arena', 'Neumos', 'Barboza', 'Chop Suey', 'Clock-Out Lounge', 'Royal Room', 'El Corazon', 'Nectar Lounge', 'Tractor Tavern', 'Sunset Tavern', 'Substation', 'Fremont Abbey', 'Hidden Hall', 'Rabbit Box', 'Ballard Homestead', 'Tacoma Dome', 'White River Amphitheatre', 'accesso ShoWare Center', 'Chateau Ste. Michelle', 'Muckleshoot Casino', 'Emerald Queen Casino', 'Bumbershoot', 'Northwest Folklife', 'PrideFest', 'Baba Obscura', 'The Rendezvous', 'The Black Lodge', 'The Shop', 'Belltown Yacht Club', 'Quality Flea Center', 'queer/bar', 'Victory Hall', 'Seattle SantaCon'];
   var DEFAULT_OFF = ['SIFF Cinema Uptown', 'Pacific Science Center', 'MoPOP', 'Children\'s Theatre', 'KEXP', 'Convention Center', 'Kerry Hall', 'Klondike Gold Rush NHP', 'Woodland Park Zoo', 'Around Pioneer Square', 'Starfire Stadium', 'Capitol Hill Block Party', 'MOHAI', 'SIFF Film Center', 'SIFF Cinema Downtown'];
   var PREFS_KNOWN_FROM = 'SIFF Cinema Uptown'; // the first default-off venue: a fresh site, so every saved pref set already knows them all
 
@@ -1074,6 +1085,7 @@
     ['venue', 'SIFF Cinema Downtown'], // 2026-10-31: 94 slots, 19 digits
     ['venue', 'The Black Lodge'], ['venue', 'The Shop'], ['venue', 'Belltown Yacht Club'], ['venue', 'Quality Flea Center'],
     ['venue', 'queer/bar'], ['venue', 'Victory Hall'], // 2026-11-03: the DICE venues, 100 slots, 20 digits
+    ['venue', 'Seattle SantaCon'],
   ];
 
   // The words the page uses for the place
