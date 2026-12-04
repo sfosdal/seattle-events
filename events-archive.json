@@ -18773,6 +18773,391 @@
     "checked": "2026-11-29T20:41:08.859Z",
     "from": 15.47
    }
+  },
+  {
+   "venue": "Convention Center",
+   "title": "INTERFACE 2026",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://f2fevents.com/event/sea25/",
+   "type": "expo",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "The Chamber's 2026 Public Officials Reception",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.seattlechamber.com/",
+   "type": "community",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Corporate Member Weekend",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/corporate-member-weekend/"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Igniter Evening: Flutter & Flourish",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/igniter-evening-flutter-flourish/"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47945",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "L T Denny Holiday Open House",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/l-t-denny-holiday-open-house/",
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-03",
+   "time": "12:30:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-field-trips-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Student Matinee)",
+   "date": "2026-12-03",
+   "time": "13:00",
+   "url": "https://www.stgpresents.org/events/the-outsiders-student-matinee/",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-03",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-03",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:21:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-03",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:54:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-03",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43765"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-03",
+   "time": "16:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:38:00"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Sunset Art Walk Markets",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://downtownseattle.org/event/sunset-art-walk-markets/",
+   "type": "community"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Broadway Inclusion Program @ Kerry Hall – Disney’s Beauty and The Beast",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://www.stgpresents.org/events/broadway-inclusion-program-kerry-hall-disneys-beauty-and-the-beast/",
+   "type": "arts"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Wreath Bar and Holiday Tree Lot",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/our-events/wreath-bar-and-holiday-tree-lot/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "December First Thursday Art Walk: 12/3",
+   "date": "2026-12-03",
+   "time": "17:00",
+   "url": "https://pioneersquare.org/art-walks/december-first-thursday-art-walk-12-3/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "Hen",
+   "date": "2026-12-03",
+   "time": "17:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/hen",
+   "movie": true,
+   "end": "18:36:00"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Jazz Night School Fall Performances",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "url": "https://www.strangertickets.com/events/189450191/jazz-night-school-fall-performances",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "A Christmas Carol – Starring Jacob Storms",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "url": "https://therendezvous.strangertickets.com/events/189328015/a-christmas-carol-starring-jacob-storms",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Jacqueline Tabor || Pioneer Square First Thursday Art Walk",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/jacqueline-tabor-pioneer-square-first-thursday-art-walk-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "feeble little horse",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/feeble-little-horse-tickets-1459430",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Tommy Fleece",
+   "date": "2026-12-03",
+   "time": "19:00",
+   "url": "https://www.thebarboza.com/events/detail/tommy-fleece-tickets-1596352",
+   "type": "concert"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Dallas Stars",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-dallas-stars-seattle-washington-12-03-2026/event/0F0064C4A082A2C8",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN+",
+     "HULU",
+     "Disney+",
+     "SN+"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-29T20:41:07.518Z",
+    "from": 49.2
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Drop The Star - Ages 21+",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "David Dondero, Barton Carroll, Lenny Voter",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/G451add1f25f",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Beavis and Butt-Head Do America",
+   "date": "2026-12-03",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-open-road/beavis-and-butt-head-do-america",
+   "end": "20:21:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Paris Chansons",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://thetripledoor.net/event/6745590/780999362/paris-chansons",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "The Spinners",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8836",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Talking About Race When the Conversation Gets Hard",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/talking-about-race/",
+   "type": "arts"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-03-2026/event/0F0064FDB1979980",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:57:41.385Z",
+    "from": 67.6
+   }
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "accesso ShoWare Center",
+   "title": "100.7 Hometown Holiday w/ Gavin Adcock",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.accessoshowarecenter.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available",
+   "date": "2026-12-03",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-03",
+   "time": "19:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:46:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "First Thursday Art Walk - Free Show",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://seattlejazzfellowship.org/events/1st-thursday-art-walk-free-show-xpyjj-scpy8-c7e9h-nb2z8-nakx6-f7j3n",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Ghoul Talk, Steel Cartwheel, Kitty O'Hara",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a9211d7a0dc5200014fb657",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Matt Rogers",
+   "date": "2026-12-03",
+   "time": "20:00",
+   "url": "https://www.stgpresents.org/events/matt-rogers/",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Pronoia Program Benefit Show",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/pronoia-program-benefit-show-chop-suey-tickets/14408494"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "A John Prine Christmas w/ Jenner Fox Band *partially seated*",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/a-john-prine-christmas-w-tractor-tickets/15036373",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Kamasi Washington with Bartees Strange, mega cat",
+   "date": "2026-12-03",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1593448/kamasi-washington-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Clock-Out Lounge Presents: Imprecation w/ Torture Rack and Noroth (record release)",
+   "date": "2026-12-03",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-imprecation-clock-out-lounge-tickets/14931813",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "1788-L",
+   "date": "2026-12-03",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/1788-l-tickets-2002459212409",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-03",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109576585",
+   "type": "concert"
   }
  ]
 }
