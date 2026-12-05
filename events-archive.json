@@ -19398,13 +19398,7 @@
    "date": "2026-12-04",
    "time": "19:30:00",
    "url": "https://www.ticketmaster.com/the-fab-four-tribute-to-the-seattle-washington-12-04-2026/event/0F006472DFE4AB09",
-   "type": "concert",
-   "tickets": {
-    "box": null,
-    "resale": 0,
-    "checked": "2026-12-04T23:46:01.267Z",
-    "from": 55.1
-   }
+   "type": "concert"
   },
   {
    "venue": "5th Avenue Theatre",
@@ -19490,13 +19484,7 @@
    "date": "2026-12-04",
    "time": "20:00:00",
    "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-04-2026/event/0F0064FDB19E9987",
-   "type": "arts",
-   "tickets": {
-    "box": null,
-    "resale": 0,
-    "checked": "2026-11-21T00:58:01.404Z",
-    "from": 67.6
-   }
+   "type": "arts"
   },
   {
    "venue": "ACT Theatre",
@@ -19535,13 +19523,7 @@
    "date": "2026-12-04",
    "time": "21:00:00",
    "url": "https://www.ticketweb.com/event/candi-pop-christmas-party-chop-suey-tickets/13968274",
-   "type": "concert",
-   "tickets": {
-    "box": null,
-    "resale": 0,
-    "checked": "2026-12-04T22:56:35.002Z",
-    "from": 13.41
-   }
+   "type": "concert"
   },
   {
    "venue": "Showbox at the Market",
