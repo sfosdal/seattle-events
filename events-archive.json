@@ -19167,6 +19167,420 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109576585",
    "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B: 2-Day Pass",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/tape-b-2day-pass-seattle-washington-12-04-2026/event/0F0064F4CB69E2C8",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Wamu Theater Amplified: 2-Day Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-2day-tape-b-seattle-washington-12-04-2026/event/0F0064F899EAADA4"
+  },
+  {
+   "venue": "Occidental Square",
+   "title": "Gnome for the Holidays",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://downtownseattle.org/event/gnome-for-the-holidays/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47946",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-04",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-04",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-04",
+   "time": "15:40:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:02:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-04",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:51:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-04",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43766"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-04",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "18:13:00"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "On the Road",
+   "date": "2026-12-04",
+   "time": "16:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/on-the-road",
+   "movie": true,
+   "end": "18:23:00"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Broadway + Performing Arts Workshop Series: The Outsiders Dance Masterclass",
+   "date": "2026-12-04",
+   "time": "17:00",
+   "url": "https://www.stgpresents.org/events/broadway-performing-arts-workshop-series-the-outsiders-dance-masterclass/",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Jazz Night School Fall Performances",
+   "date": "2026-12-04",
+   "time": "17:30",
+   "url": "https://www.strangertickets.com/events/189450581/jazz-night-school-fall-performances",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Fat, Evil Children",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "url": "https://www.thebarboza.com/events/detail/fat-evil-children-tickets-1646139",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "A Christmas Carol – Starring Jacob Storms",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "url": "https://therendezvous.strangertickets.com/events/189328024/a-christmas-carol-starring-jacob-storms",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Symetra Holiday Film Series at Winterfest: Prancer",
+   "date": "2026-12-04",
+   "time": "18:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/symetra-holiday-film-series-at-winterfest-prancer",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 1",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Black Lodge",
+   "title": "Fashion Change, Brainwash Victims + more",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6af7aafdcf06d60001a0e9b0",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Traitors: Murder Mystery",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/the-traitors-murder-mystery/",
+   "type": "community"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-04-2026/event/0F0064F4C041D0B7",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-04-2026/event/0F0064F713DBDB32"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Apes of the State - 10 Year Anniversary ",
+   "date": "2026-12-04",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/V58759e2b1b1",
+   "type": "concert",
+   "end": "23:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "accesso ShoWare Center",
+   "title": "Seattle Thunderbirds vs. Kelowna Rockets",
+   "date": "2026-12-04",
+   "time": "19:05:00",
+   "url": "https://www.accessoshowarecenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-04",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "21:09:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Alex Chadsey Trio",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74",
+   "type": "concert"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "WHY? w/ Kitty Ray",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://thetripledoor.net/event/6686836/774786714/why-w-kitty-ray",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "The Spinners",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8836",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "The Fab Four: Tribute to the Beatles' A Hard Day's Night",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-fab-four-tribute-to-the-seattle-washington-12-04-2026/event/0F006472DFE4AB09",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:46:01.267Z",
+    "from": 55.1
+   }
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Acapulco Lips - Ages 21+",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:31:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: Opening Night",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-opening-night"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47375",
+   "type": "arts"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Ehab Tawfik Live In Seattle",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://townhallseattle.org/event/ehab-tawfik-live-in-seattle/",
+   "type": "arts"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Deep Fat Fried Podcast - Prattle in Seattle",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/deep-fat-fried-podcast-prattle-in-seattle-04-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Gibby Haynes: Butthole Surfers Mania",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/gibby-haynes-butthole-surfers-mania-04-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "The Jayhawks",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "url": "https://www.stgpresents.org/events/the-jayhawks/",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-04-2026/event/0F0064FDB19E9987",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-11-21T00:58:01.404Z",
+    "from": 67.6
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "\"A Very Boy Band Christmas Party\" Ft All4doras - Seattle's only tribute boy band w/ DancingFaraz",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/a-very-boy-band-christmas-tractor-tickets/14369134",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Frost Children with Kuru",
+   "date": "2026-12-04",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1587773/frost-children-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "The Kings and Queens of King County, Kamama, Paper Trails",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6aec06396e90670001517744",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Candi Pop! (Christmas Party!)",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/candi-pop-christmas-party-chop-suey-tickets/13968274",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T22:56:35.002Z",
+    "from": 13.41
+   }
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Bolo The DJ with Leah York and Desejo B2B Kusco",
+   "date": "2026-12-04",
+   "time": "21:00:00",
+   "url": "https://www.axs.com/events/1569821/bolo-the-dj-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Fridays at Trinity • Seattle's Biggest Party",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/fridays-at-trinity-seattles-biggest-party-tickets-2000102910647",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "Under The Mistletoe - Justin Bieber Dance Party!",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://www.neumos.com/events/detail/under-the-mistletoe-justin-bieber-dance-party-tickets-1682546",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "Afterlife Afterparty: Frost Children (DJ)",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/afterlife-afterparty-frost-children-dj-tickets-2003534267929",
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Club 90's: 2000's Night",
+   "date": "2026-12-04",
+   "time": "22:00",
+   "url": "https://calendar.thecrocodile.com/shows/club-90-s-2000-s-night-04-dec",
+   "type": "concert"
   }
  ]
 }
