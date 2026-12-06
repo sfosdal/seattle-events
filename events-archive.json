@@ -19447,6 +19447,15 @@
    "type": "arts"
   },
   {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
    "venue": "Town Hall Seattle",
    "title": "Ehab Tawfik Live In Seattle",
    "date": "2026-12-04",
@@ -19562,6 +19571,697 @@
    "date": "2026-12-04",
    "time": "22:00",
    "url": "https://calendar.thecrocodile.com/shows/club-90-s-2000-s-night-04-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Arena",
+   "title": "Washington Huskies Womens Basketball vs. USC Trojans Womens Basketball",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://gohuskies.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43767"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Urban Craft Uprising",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/urban-craft-uprising-x47107",
+   "type": "expo"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47947",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Irish Cover Band",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "23rd Annual Aspj – Night 2",
+   "date": "2026-12-05",
+   "time": "07:00",
+   "url": "https://centralsaloon.com/events/23rd-annual-aspj-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-05",
+   "time": "10:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-05",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51750"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612051100",
+   "type": "community"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Broadway Vocal Performance Workshop Series",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "url": "https://www.stgpresents.org/events/broadway-vocal-performance-workshop-series/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-05",
+   "time": "11:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "14:12:00"
+  },
+  {
+   "venue": "Seattle SantaCon",
+   "title": "Seattle SantaCon 2026",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "url": "https://www.eventbrite.com/e/seattle-santacon-2026-tickets-1976780015239",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Ice Sculpting: Chan Kitburi",
+   "date": "2026-12-05",
+   "time": "12:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-ice-sculpting",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-05",
+   "time": "12:10:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "15:04:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-05",
+   "time": "12:25:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "14:23:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: SANCA",
+   "date": "2026-12-05",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-sanca",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Klondike Gold Rush NHP",
+   "title": "Living Voices: Within the Silence",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138077",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Hemlock Market",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/hemlock-market-2/",
+   "type": "community"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "LS 101: Basics of Live Sound",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://link.dice.fm/ja99e3175ce4",
+   "type": "community",
+   "end": "15:00:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "SP 101: Intro to VERA's Screen Print Studio",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://link.dice.fm/Q15def65fa36",
+   "type": "community",
+   "end": "15:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-05",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "14:51:00"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-05",
+   "time": "13:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "On the Road",
+   "date": "2026-12-05",
+   "time": "13:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/on-the-road",
+   "movie": true,
+   "end": "15:18:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-05-2026/event/0F0064FDB1A59990",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:08:51.793Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show: ASL Interpreted Performance",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-asl-interpreted-performance"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-05",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47376",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Northwest Boychoir",
+   "date": "2026-12-05",
+   "time": "14:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-northwest-boychoir",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612051500",
+   "type": "community"
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-05",
+   "time": "15:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-05",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:01:00"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "SCT Bee!",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.sct.org/onstage/productions/sct-bee/",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: KlezKidz",
+   "date": "2026-12-05",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-klezkidz",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "🎄 Bingo Loco Presents: Name That Song – Christmas Special 🎅✨",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "url": "https://calendar.thecrocodile.com/shows/bingo-loco-presents-name-that-song-05-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Grapevine Groove - Ages 21+",
+   "date": "2026-12-05",
+   "time": "17:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Jazz Night School Fall Performances",
+   "date": "2026-12-05",
+   "time": "17:30",
+   "url": "https://www.strangertickets.com/events/189450597/jazz-night-school-fall-performances",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "25th Anniversary of musicforthemorningafter Pete Yorn solo acoustic",
+   "date": "2026-12-05",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/25th-anniversary-of-musicforthemorningafter-pete-chop-suey-tickets/14199514",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-04T22:56:36.769Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Triple Door",
+   "title": "The Bad Plus Farewell Tour",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://thetripledoor.net/event/6653022/770907341/the-bad-plus-farewell-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Wishy",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "url": "https://www.thebarboza.com/events/detail/wishy-tickets-1542161",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-05",
+   "time": "18:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51752"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Candlelight Concert",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://townhallseattle.org/event/candlelight-concert-dec5-630pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "A Christmas Carol – Starring Jacob Storms",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "url": "https://therendezvous.strangertickets.com/events/189328033/a-christmas-carol-starring-jacob-storms",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "New Constellations",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/new-constellations-tickets-1505913",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Saturday Shenanigans at Gallery Erato: Channel Redd",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/saturday-shenanigans-at-gallery-erato-channel-redd/",
+   "type": "community"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Amber Autry",
+   "date": "2026-12-05",
+   "time": "19:00",
+   "url": "https://www.stgpresents.org/events/amber-autry/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Tape B",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/tape-b-seattle-washington-12-05-2026/event/0F0064F4C3DCD65E",
+   "type": "concert",
+   "tickets": {
+    "box": 1514,
+    "resale": 49,
+    "checked": "2026-12-02T01:17:38.982Z",
+    "from": 60
+   }
+  },
+  {
+   "venue": "accesso ShoWare Center",
+   "title": "Unwrapped - An Acoustic Holiday",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.accessoshowarecenter.com/"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "Whitechapel with Netherwalker, The Acacia Strain, Chelsea Grin",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1479294/whitechapel-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Wild Rumours: A Fleetwood Mac Experience with Bowie/Rex & His Boogie Army",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://www.axs.com/events/1622829/wild-rumours-a-fleetwood-mac-experience-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Apes of the State - 10 Year Anniversary ",
+   "date": "2026-12-05",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/W9ba17b833dc",
+   "type": "concert",
+   "end": "23:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Tape B (Not an Event Ticket)",
+   "date": "2026-12-05",
+   "time": "19:05:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-tape-b-not-seattle-washington-12-05-2026/event/0F0064F89A47AE5C",
+   "tickets": {
+    "box": 200,
+    "resale": 0,
+    "checked": "2026-12-02T01:17:54.690Z",
+    "from": 35
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Wayne Horvitz",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e-w9saz",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "The Spinners",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8836",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Henry Mansfield: Fourth Annual Winter Prom Concert",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/henry-mansfield-prom/",
+   "type": "arts"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Jonas Brothers: The Burning Up Tour All Over Again",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/jonas-brothers-the-burning-up-tour-seattle-washington-12-05-2026/event/0F00650D9D7768D8",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-29T20:41:27.562Z",
+    "from": 88.06
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Small Plates Experience - Jonas Brothers",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/small-plates-experience-jonas-brothers-seattle-washington-12-05-2026/event/0F00657ED1706E5E",
+   "tickets": {
+    "box": 63,
+    "resale": 0,
+    "checked": "2026-12-04T22:58:18.665Z",
+    "from": 150
+   }
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51896"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-05",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47377",
+   "type": "arts"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Guilt Trip",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/mammoth-nw-presents-guilt-trip-05-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "Cr1tter",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "url": "https://www.eventbrite.com/e/cr1tter-tickets-2003534312061",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-05-2026/event/0F0064FDB1AB999C",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:09:11.868Z",
+    "from": 55.6
+   }
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "Choir! Choir! Choir! Un-SILENT Night: An Epic Holiday Sing-Along!",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/choir-choir-choir-unsilent-night-an-seattle-washington-12-05-2026/event/0F0064A5F2A762AC",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T23:47:44.613Z",
+    "from": 48.6
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "KEXP Presents! Sera Cahoone w/ Serafima & The Shakedowns (Night One)",
+   "date": "2026-12-05",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/kexp-presents-sera-cahoone-w-tractor-tickets/15033383",
+   "type": "concert"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "The Bad Plus Farewell Tour",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "url": "https://thetripledoor.net/event/6653023/770907343/the-bad-plus-farewell-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Rock N Roll Fantasy Camp Performance plus All Star Jam- free",
+   "date": "2026-12-05",
+   "time": "20:30:00",
+   "url": "https://www.ticketweb.com/event/rock-n-roll-fantasy-camp-clock-out-lounge-tickets/14298924",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T22:56:40.944Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Candlelight Concert",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "url": "https://townhallseattle.org/event/candlelight-concert-dec5-845pm/",
+   "type": "arts"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "The Crocodile Presents: Harbour w/ The Silkies, guests",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6a34c7d26750a500019a7fac",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "The Shop",
+   "title": "SIDEPIECE at Exit 206",
+   "date": "2026-12-05",
+   "time": "21:00",
+   "url": "https://dice.fm/event/6a6a4e47760a37000145f641",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "MILKSHAKE (2000's Club & Pop Hits!)",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/milkshake-2000s-club-pop-chop-suey-tickets/14420454",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-04T22:56:42.967Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Dr. Gabba",
+   "date": "2026-12-05",
+   "time": "21:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "🎄 Bingo Loco Presents: Name That Song – Christmas Special 🎅✨",
+   "date": "2026-12-05",
+   "time": "21:30",
+   "url": "https://calendar.thecrocodile.com/shows/bingo-loco-presents-name-that-song-05-dec-98015",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Reload Saturdays at Trinity • Entertaining Seattle's Dance Community",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000106211520",
    "type": "concert"
   }
  ]
