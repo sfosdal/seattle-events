@@ -20263,6 +20263,498 @@
    "time": "22:00",
    "url": "https://www.eventbrite.com/e/reload-saturdays-at-trinity-entertaining-seattles-dance-community-tickets-2000106211520",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43768"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-06",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47948",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Urban Craft Uprising",
+   "date": "2026-12-06",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/urban-craft-uprising-x47108",
+   "type": "expo"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612061100",
+   "type": "community"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "Drag Brunch - Russian Seattle for Freedom",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "url": "https://therendezvous.strangertickets.com/events/189557445/drag-brunch-russian-seattle-for-freedom",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51753"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-06",
+   "time": "11:50:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "14:12:00"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Writing Workshop",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-writing-workshop/?date=202612061200",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "14:31:00"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47378",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Garfield Jazz Band",
+   "date": "2026-12-06",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-garfield-jazz-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Woodland Park Zoo",
+   "title": "A Brush With Nature: Emma Giles",
+   "date": "2026-12-06",
+   "time": "13:00",
+   "url": "https://www.zoo.org/brushwithnature",
+   "type": "community"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-06-2026/event/0F0064FDB1B599AB",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:09:31.997Z",
+    "from": 73.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "14:54:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-06",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "14:51:00"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-06",
+   "time": "13:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "On the Road",
+   "date": "2026-12-06",
+   "time": "13:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/on-the-road",
+   "movie": true,
+   "end": "15:18:00"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Holiday Party",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://townhallseattle.org/event/holiday-party/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Songwriters Rooms",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "url": "https://www.stgpresents.org/events/songwriters-rooms/",
+   "type": "arts"
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-06",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-06",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612061500",
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51754"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Kraken Pregame in the Armory 26/27",
+   "date": "2026-12-06",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27-x51925",
+   "free": true,
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN+",
+     "Prime Video",
+     "KONG"
+    ]
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-06",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "18:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Twilight",
+   "date": "2026-12-06",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/programs-and-events/siff-book-club/twilight",
+   "end": "18:07:00"
+  },
+  {
+   "venue": "accesso ShoWare Center",
+   "title": "Seattle Thunderbirds vs. Victoria Royals",
+   "date": "2026-12-06",
+   "time": "16:05:00",
+   "url": "https://www.accessoshowarecenter.com/events",
+   "type": "sports"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Buffalo Sabres",
+   "date": "2026-12-06",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-buffalo-sabres-seattle-washington-12-06-2026/event/0F0064C4A088A2D0",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "NHLN",
+     "SN+",
+     "Prime Video",
+     "KONG"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-05T21:29:58.541Z",
+    "from": 60.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "summercoat, Veradas, Long Dark Moon, Bøsque",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.ticketweb.com/event/summercoat-veradas-long-dark-moon-chop-suey-tickets/14415394",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:11:31.724Z",
+    "from": 15.47
+   }
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-06",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47379",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Cherrie Adams with The Forman-Finley Band",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://www.strangertickets.com/events/185669610/cherrie-adams-with-the-forman-finley-band",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Trask",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "url": "https://www.thebarboza.com/events/detail/trask-tickets-1636462",
+   "type": "concert"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Raised By TV Events Presents: all ages Buffy Trivia Night",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/raised-by-tv-events-presents-clock-out-lounge-tickets/14351374",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-06T00:11:33.668Z",
+    "from": 11.3
+   }
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "KEXP Presents! Sera Cahoone w/ Chris Pureka (Night Two)",
+   "date": "2026-12-06",
+   "time": "18:00:00",
+   "url": "https://www.ticketweb.com/event/kexp-presents-sera-cahoone-w-tractor-tickets/15033393",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "The Outsiders (Touring)",
+   "date": "2026-12-06",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/the-outsiders-touring-seattle-washington-12-06-2026/event/0F0064FDB1BB99B3",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-05T02:09:52.180Z",
+    "from": 55.6
+   }
+  },
+  {
+   "venue": "Neumos",
+   "title": "Father Of Peace",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/father-of-peace-tickets-1496637",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "Monty",
+   "date": "2026-12-06",
+   "time": "19:00",
+   "url": "https://www.eventbrite.com/e/monty-tickets-2004962120675",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "I-90 Fiasco - Ages 21+",
+   "date": "2026-12-06",
+   "time": "19:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-06",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:13:00"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "The Spinners",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8836",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Cascade of History: Live Broadcast",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/i-still-love-radio-and-christmas/",
+   "type": "arts"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Tractor Tavern Presents: Two Runner, Bad Posture Club, Chris King (solo)",
+   "date": "2026-12-06",
+   "time": "19:30",
+   "url": "https://dice.fm/event/6a2db8d589b9e700012151e1",
+   "end": "22:30",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox SoDo",
+   "title": "2026 ONEUS World Tour: Full Moon",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Mask-Required",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "New Works Reading: Antigone",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/antigone",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51897"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-06",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "How The Grouch Stole Christmas Tour 2026 - The Grouch & Eligh ft. AmpLive, Brother Ali & Lyrics Born",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/how-the-grouch-stole-christmas-tour-2026-the-grouch-eligh-ft-amplive-with-special-guest-brother-ali-06-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "John Craigie",
+   "date": "2026-12-06",
+   "time": "20:00",
+   "url": "https://www.stgpresents.org/events/john-craigie/",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Triumph: The Rock & Roll Machine Reloaded Tour",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/triumph-the-rock-roll-machine-reloaded-seattle-washington-12-06-2026/event/0F0065130A64E3E0",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-31T05:17:58.130Z"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Tractor Presents: Two Runner w/ guests AT The Sunset",
+   "date": "2026-12-06",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/tractor-presents-two-runner-w-tractor-tickets/14201114",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Flammable",
+   "date": "2026-12-06",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/14002394",
+   "type": "concert"
   }
  ]
 }
