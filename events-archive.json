@@ -20755,6 +20755,315 @@
    "time": "22:00:00",
    "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/14002394",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47949",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-07",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-12-07",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202612071000",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "A Walk with The Boz",
+   "date": "2026-12-07",
+   "time": "13:00",
+   "url": "https://pioneersquare.org/our-events/a-walk-with-the-boz/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-07",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "17:24:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-07",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-07",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:51:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-07",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43769"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-07",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:16:00"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Seahawks MNF Watch Party!",
+   "date": "2026-12-07",
+   "time": "17:00",
+   "url": "https://app.opendate.io/e/seahawks-mnf-watch-party-december-07-2026-790339",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   }
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. Dallas Cowboys",
+   "date": "2026-12-07",
+   "time": "17:15:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-dallas-cowboys-seattle-washington-12-07-2026/event/0F006482E68C74B1",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-06T20:26:04.449Z",
+    "from": 154.7
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Monday Night Football Seahawks vs Cowboys",
+   "date": "2026-12-07",
+   "time": "17:15:00",
+   "url": "https://www.ticketweb.com/event/monday-night-football-seahawks-vs-clock-out-lounge-tickets/14427294",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T21:28:28.476Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Rock ‘n’ Roll Fantasy Camp Presents: Sounds of Seattle: Vol. 2 || Performance!",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/rock-n-roll-fantasy-camp-presents-sounds-of-seattle-vol-2-performance/",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Damnation",
+   "date": "2026-12-07",
+   "time": "18:30:00",
+   "url": "https://www.siff.net/programs-and-events/siff-movie-club/damnation",
+   "end": "20:26:00"
+  },
+  {
+   "venue": "Barboza",
+   "title": "June McDoom",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://www.thebarboza.com/events/detail/june-mcdoom-tickets-1541338",
+   "type": "concert"
+  },
+  {
+   "venue": "The Black Lodge",
+   "title": "Mother Soki",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6abd9781c82c8000014e97ea",
+   "end": "23:00",
+   "soldOut": true,
+   "type": "concert"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Olivia Rodrigo: The Unraveled Tour",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-seattle-washington-12-07-2026/event/0F00649DD1062FF0",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T01:05:53.205Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Reward, Foxglove, thedaybeforewemet, Withered",
+   "date": "2026-12-07",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/h4fc68b0ad01",
+   "type": "concert",
+   "end": "23:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-dfs66",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Ben Dunnill's \"I Loved You in November\" Tour",
+   "date": "2026-12-07",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/186399322/ben-dunnills-i-loved-you-in-november-tour",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "VIP M&G ADD-ON",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/vip-mg-addon-seattle-washington-12-07-2026/event/0F0064BBE10E0D05",
+   "tickets": {
+    "box": 62,
+    "resale": 0,
+    "checked": "2026-12-07T23:52:17.544Z",
+    "from": 106
+   }
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "A Drag Queen Christmas",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/a-drag-queen-christmas-seattle-washington-12-07-2026/event/0F0064BBD401F0BF",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T23:52:37.616Z",
+    "from": 65.1
+   }
+  },
+  {
+   "venue": "Fremont Abbey",
+   "title": "Oliver Hazard",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/oliver-hazard-the-fremont-abbey-tickets/14980853",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-07",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "21:28:00"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Seahawks vs. Cowboys Post-Game Get-Down w/ Wavvvy Dance Party",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://centralsaloon.com/events/seahawks-vs-cowboys-afterparty-w-wavvvy-dance-party-2/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "ABC"
+    ]
+   }
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Emo Orchestra w/ Spill Canvas",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/emo-orchestra-w-spill-canvas-07-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Strawberry Guy",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/strawberry-guy-seattle-washington-12-07-2026/event/0F0064BAA18786DE",
+   "type": "concert",
+   "tickets": {
+    "box": 275,
+    "resale": 28,
+    "checked": "2026-12-07T23:52:39.890Z",
+    "from": 38
+   }
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Anna Eisch, Persephone Darke, Fish Teeth",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/anna-eisch-persephone-darke-fish-chop-suey-tickets/15067183",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T21:29:35.462Z",
+    "from": 15.47
+   }
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Jessica Lea Mayfield w/ Horsepower",
+   "date": "2026-12-07",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/jessica-lea-mayfield-w-horsepower-tractor-tickets/14236494",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-10-16T06:50:11.613Z"
   }
  ]
 }
