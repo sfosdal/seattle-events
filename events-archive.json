@@ -21064,6 +21064,249 @@
    "type": "concert",
    "status": "cancelled",
    "statusSince": "2026-10-16T06:50:11.613Z"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47950",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-08",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-08",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Screen Printing Open Session",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://link.dice.fm/L5a515310571",
+   "type": "community",
+   "end": "20:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "17:58:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:51:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-08",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43770"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-08",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "18:09:00"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "STG’s Local Vocals Choir Class",
+   "date": "2026-12-08",
+   "time": "18:00",
+   "url": "https://www.stgpresents.org/events/stgs-local-vocals-choir-class/",
+   "type": "arts"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Raised By TV Events Presents: all ages Avengers films Trivia Night",
+   "date": "2026-12-08",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/raised-by-tv-events-presents-clock-out-lounge-tickets/14351404",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-07T21:28:35.600Z",
+    "from": 11.3
+   }
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Slow Joy",
+   "date": "2026-12-08",
+   "time": "18:30:00",
+   "url": "https://link.dice.fm/l91925d2a55c",
+   "type": "concert",
+   "end": "22:30:00"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Covers for Cancer: Element 47 • Merchant Mariner • The Getaways",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/covers-for-cancer-element-47-merchant-mariner-the-getaways/",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "Ripe",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/ripe-tickets-1585380",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Jeremiah Chiu",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "url": "https://www.thebarboza.com/events/detail/jeremiah-chiu-tickets-1608435",
+   "type": "concert"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Olivia Rodrigo: The Unraveled Tour",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/olivia-rodrigo-the-unraveled-tour-seattle-washington-12-08-2026/event/0F00649DE731624A",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-07T01:05:58.330Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Alaska Airlines Arena",
+   "title": "Washington Huskies Mens Basketball vs. Southern Utah Thunderbirds Mens Basketball",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://gohuskies.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "You Can See Everything",
+   "date": "2026-12-08",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything",
+   "movie": true,
+   "end": "21:54:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Youth Jam Session",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/all-ages-jam-session-etyrm-2jj4l-pgb9y-k3mnj-lw6e7",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "Nearly Dan - A Very Nearly Christmas",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8843",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "SAAS Advanced Jazz Band",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/189254212/saas-advanced-jazz-band",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Suicide Silence with Emmure, AngelMaker, and Synestia",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.axs.com/events/1521766/suicide-silence-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-08",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:31:00"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "The Dread Crew Of Oddwood",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/the-dread-crew-of-oddwood-08-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "London Elektricity",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.eventbrite.com/e/london-elektricity-tickets-2005484803032",
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Bryan Andrews",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/bryan-andrews-08-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "UNKLE",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://www.stgpresents.org/events/unkle/",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Trick Bag Presents: Throwaway Style Showcase ft: Debt Rag, Miscomings, DJ Martin Douglas",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6ad949bae5eaa500016fd03f",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "The Bobby Lees w/ Forty Feet Tall",
+   "date": "2026-12-08",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/the-bobby-lees-w-forty-tractor-tickets/14903983",
+   "type": "concert"
   }
  ]
 }
