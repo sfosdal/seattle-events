@@ -21570,6 +21570,338 @@
    "date": "2026-12-09",
    "time": "20:00:00",
    "url": "https://www.axs.com/events/1489846/yaelokre-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47952",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-10",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Second Thursday: Live Music Lunch Hour with Sarah Fletcher",
+   "date": "2026-12-10",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/second-thursday-live-music-lunch-hour-with-sarah-fletcher/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-10",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine",
+   "movie": true,
+   "end": "17:58:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Elsinore",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:51:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-10",
+   "time": "16:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43772"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-10",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:31:00"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Musical Theatre Trivia",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/musical-theatre-trivia/",
+   "type": "community"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "A Christmas Carol – Starring Jacob Storms",
+   "date": "2026-12-10",
+   "time": "18:30",
+   "url": "https://therendezvous.strangertickets.com/events/189328132/a-christmas-carol-starring-jacob-storms",
+   "type": "concert"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. Washington Capitals",
+   "date": "2026-12-10",
+   "time": "18:30:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-washington-capitals-seattle-washington-12-10-2026/event/0F0064C4A08EA2DD",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN",
+     "SN+",
+     "TVAS"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T01:22:11.049Z",
+    "from": 60.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200054/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dogstrum • W.I.T. • Special Guests",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/dogstrum-w-special-guests/",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "Terra Nobody",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "url": "https://www.thebarboza.com/events/detail/terra-nobody-tickets-1542434",
+   "type": "concert"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans featuring Angie Winans & Debbie Winans",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/christmas-with-cece-winans-featuring-angie-seattle-washington-12-10-2026/event/0F0064E2D49DBD86",
+   "type": "concert",
+   "tickets": {
+    "box": 531,
+    "resale": 56,
+    "checked": "2026-12-10T00:37:59.716Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "Christmas with CeCe Winans | Official Ticket + Hotel Packages",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://travel.ticketmaster.com/en-US/event/140287175/pf?_uid=ac74da7d-8f54-4d50-8b7e-dbdb135f1d70&utm_source=TPR&utm_medium=TMADP_ChristmasWithCeCeWinans1210",
+   "type": "concert"
+  },
+  {
+   "venue": "Alaska Airlines Arena",
+   "title": "Washington Huskies Womens Basketball vs. Southern Jaguars Womens Basketball",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://gohuskies.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Hidden Track: Sea Cities Classic's Show",
+   "date": "2026-12-10",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/S77caec39129",
+   "type": "concert",
+   "end": "22:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Paper Tiger",
+   "date": "2026-12-10",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/paper-tiger",
+   "movie": true,
+   "end": "21:09:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Brian Kirk",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-a7z74-8zwd5-hen2e",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "Nearly Dan - A Very Nearly Christmas",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8843",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Far Reaches / Collin Salcido / Killbilly / Primal Beast",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "url": "https://www.elcorazonseattle.com/shows/far-reaches-electric-head-killbilly-primal-beast-10-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "On the Boards",
+   "title": "David Roussève/REALITY",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://ontheboards.org/events/26-27/becoming-daddy-af"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Open Captioning",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51899"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47380",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-10",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Merry Jazzmas",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://www.strangertickets.com/events/188571836/merry-jazzmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Sold Out! Willi Carlisle - The Universal Bubba Tour w/ Amelia Day",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://app.opendate.io/e/sold-out-willi-carlisle-the-universal-bubba-tour-w-amelia-day-december-10-2026-761621",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Ice Goth V ft: Vanilla Abstract, Zookraught, Shime, Torch",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6afe3d835dd5bb0001e9819d",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Cat Clyde & Dean Johnson",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/cat-clyde-dean-johnson-seattle-washington-12-10-2026/event/0F006503ABA19E69",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 3,
+    "checked": "2026-12-10T00:38:01.901Z",
+    "from": 43.64
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "*Sold Out* Clock-Out Lounge Presents: Blue Xmas with hostess Betty Wetter",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/sold-out-clock-out-lounge-clock-out-lounge-tickets/14354064",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T16:41:54.155Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Spike & The Gimme Gimmes with The Riverboat Gamblers, Fan Club",
+   "date": "2026-12-10",
+   "time": "20:00:00",
+   "url": "https://www.axs.com/events/1616994/spike-the-gimme-gimmes-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "While We're Young: A One Direction Dance Night - Ages 21+",
+   "date": "2026-12-10",
+   "time": "20:30:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "Substation",
+   "title": "K?D Presents: Kill The K?D",
+   "date": "2026-12-10",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/kd-presents-kill-the-kd-tickets-2003375395738",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-10",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000109627738",
+   "type": "concert"
   }
  ]
 }
