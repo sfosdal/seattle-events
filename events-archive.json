@@ -23144,6 +23144,494 @@
    "time": "23:00",
    "url": "https://www.strangertickets.com/events/189451009/taytonic-album-release",
    "type": "concert"
+  },
+  {
+   "venue": "Convention Center",
+   "title": "Halo Fest 2026",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.halowaypoint.com/halofest",
+   "type": "community",
+   "building": "Arch Building"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43775"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-13",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47955",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Railroad Way Game Day Activations",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/railroad-way-game-day-activations/?date=202612131000",
+   "type": "community"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Spotlight Card Show",
+   "date": "2026-12-13",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/spotlight-card-show-x47199",
+   "type": "expo"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Winter Pavilion Holiday Market",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/winter-pavilion-holiday-market/?date=202612131100",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Holiday Market by 210",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "url": "https://pioneersquare.org/our-events/holiday-market-by-210/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Singin’ In the Rain",
+   "date": "2026-12-13",
+   "time": "11:00:00",
+   "url": "https://www.siff.net/programs-and-events/community-screenings/singin-in-the-rain-cs",
+   "end": "12:43:00"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51757"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "School Of Rock: Season Preview",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://calendar.thecrocodile.com/shows/school-of-rock-season-preview-13-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-13",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-13",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47385",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Entertainment: Northwest Junior Pipe Band",
+   "date": "2026-12-13",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-northwest-junior-pipe-band",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-13",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Goss Productions Music School Showcase",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "http://nectarlounge.com/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-13",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "Lumen Field",
+   "title": "Seattle Seahawks vs. New York Giants",
+   "date": "2026-12-13",
+   "time": "13:25:00",
+   "url": "https://www.ticketmaster.com/seattle-seahawks-vs-new-york-giants-seattle-washington-12-13-2026/event/0F006482E69E74E3",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   },
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-10T00:52:33.125Z",
+    "from": 175.5
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-13",
+   "time": "13:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-13",
+   "time": "13:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "15:36:00"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "A Rogue’s Christmas 2026",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "url": "https://townhallseattle.org/event/a-rogues-christmas-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "The Godfather",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "end": "16:55:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "The Best Christmas Pageant Ever",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/events/special-events/the-best-christmas-pageant-ever",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "A Year With Frog and Toad KIDS",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/a-year-with-frog-and-toad-kids-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-13",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51902"
+  },
+  {
+   "venue": "Waterfront Park",
+   "title": "Waterfront Park Firepit Socials",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "url": "https://waterfrontparkseattle.org/blog/event/waterfront-park-firepit-socials/?date=202612131500",
+   "type": "community"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Clock-Out Lounge Presents: Blue Xmas with hostess Betty Wetter (PG 13+ matinee)",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-blue-clock-out-lounge-tickets/14451844",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-12T17:15:02.119Z",
+    "from": 36.51
+   }
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Artists at The Center: Zje Mongol & Friends",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/artists-at-the-center-zje-mongol-and-friends",
+   "free": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-13",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51758"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://thetripledoor.net/event/6699697/776200145/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "The Rendezvous",
+   "title": "Classic Christmas Cinema at the Jewelbox Theater",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://therendezvous.strangertickets.com/events/189643988/classic-christmas-cinema-at-the-jewelbox-theater",
+   "type": "concert"
+  },
+  {
+   "venue": "Woodland Park Zoo",
+   "title": "Pop Star Night at WildLanterns",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "url": "https://zoo.org/wildlanterns/events/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-13",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:01:00"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Eel Sallad || Seahawks vs Giants Afterparty!",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "url": "https://centralsaloon.com/events/eden-seahawks-vs-giants-afterparty/",
+   "type": "concert",
+   "watch": {
+    "tv": [
+     "Fox"
+    ]
+   }
+  },
+  {
+   "venue": "Alaska Airlines Arena",
+   "title": "Washington Huskies Mens Basketball vs. UCLA Bruins Mens Basketball",
+   "date": "2026-12-13",
+   "time": "17:00:00",
+   "url": "https://gohuskies.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-13",
+   "time": "17:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47386",
+   "type": "arts"
+  },
+  {
+   "venue": "Neumos",
+   "title": "The 6th Annual Holly Jolly Holiday Show",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "url": "https://www.neumos.com/events/detail/the-6th-annual-holly-jolly-holiday-show-tickets-1678590",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "The Godfather Part II",
+   "date": "2026-12-13",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+   "end": "21:20:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699698/776200149/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "The Black Lodge",
+   "title": "Robber Robber",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ac7f912c2c595000140b876",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Belltown Yacht Club",
+   "title": "Kill The Keg #5",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ad825a66b31ce0001f13400",
+   "end": "23:45",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-13",
+   "time": "19:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Film Center",
+   "title": "Jawbreaker: A Film About Anti Cimex",
+   "date": "2026-12-13",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/jawbreaker-a-film-about-anti-cimex",
+   "movie": true,
+   "end": "21:40:00"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "Boney James Live",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8837",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Isabella Isherwood",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/186981670/isabella-isherwood",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Mason Jennings w/ Larsen Gardens",
+   "date": "2026-12-13",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/mason-jennings-w-larsen-gardens-tractor-tickets/14300984",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "Ignite",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://www.elcorazonseattle.com/shows/ignite-w-year-of-the-cobra-13-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Tractor Tavern Presents: Genevieve Artadi ft. Louis Cole & Chiquita Magic w/ support by Chiquita Magic",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a737da22ae0be0001887499",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Angine de Poitrine",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/angine-de-poitrine-seattle-washington-12-13-2026/event/0F0064D2A7049DB8",
+   "type": "concert",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-11-12T18:29:32.824Z"
+   },
+   "soldOut": true
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Pokey LaFarge",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/pokey-lafarge-seattle-washington-12-13-2026/event/0F0064A8961188BF",
+   "type": "concert",
+   "tickets": {
+    "box": 622,
+    "resale": 3,
+    "checked": "2026-12-10T02:15:13.035Z",
+    "from": 38
+   }
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Tractor Presents: Genevieve Artadi ft. Louis Cole & Chiquita Magic",
+   "date": "2026-12-13",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/tractor-presents-genevieve-artadi-ft-tractor-tickets/15014413",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Flammable",
+   "date": "2026-12-13",
+   "time": "22:00:00",
+   "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/14002624",
+   "type": "concert"
   }
  ]
 }
