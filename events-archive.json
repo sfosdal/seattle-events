@@ -23632,6 +23632,183 @@
    "time": "22:00:00",
    "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/14002624",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43776"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47956",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-14",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dead Bars • Terra Nobody // Live Band In Seattle Taping",
+   "date": "2026-12-14",
+   "time": "06:00",
+   "url": "https://centralsaloon.com/events/dead-bars-terra-nobody-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-14",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "18:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-14",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:37:00"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Resonate #9 – Sound Mind",
+   "date": "2026-12-14",
+   "time": "18:00",
+   "url": "https://www.stgpresents.org/events/resonate-9-sound-mind/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "The Godfather Part II",
+   "date": "2026-12-14",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii",
+   "end": "21:20:00"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Industry Dance Series",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "url": "https://www.stgpresents.org/events/industry-dance-series/",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Muppet Christmas Carol",
+   "date": "2026-12-14",
+   "time": "18:30:00",
+   "url": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol",
+   "end": "19:59:00"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "CRAB w/ King Lincoln, Panoramics",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "url": "https://app.opendate.io/e/crab-w-king-lincoln-panoramics-december-14-2026-785991",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-14",
+   "time": "19:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:16:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-6x27z",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "An Evening with The Table Productions",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/an-evening-with-the-table-productions/",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "SAAS Intermediate Jazz Band",
+   "date": "2026-12-14",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/189254477/saas-intermediate-jazz-band",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-14",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "21:21:00"
+  },
+  {
+   "venue": "WAMU Theater",
+   "title": "WAMU Theater Amplified: Victoria Monet (Not an Event Ticket)",
+   "date": "2026-12-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/wamu-theater-amplified-victoria-monet-not-seattle-washington-12-14-2026/event/0F006522AA649C55",
+   "status": "cancelled",
+   "statusSince": "2026-11-13T20:29:59.081Z"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2026 Edition!",
+   "date": "2026-12-14",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-collide-clock-out-lounge-tickets/14947003",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-13T00:11:03.721Z",
+    "from": 20.03
+   }
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Victoria Monét: Frequency Of Love Tour",
+   "date": "2026-12-14",
+   "time": "21:00:00",
+   "url": "https://www.ticketmaster.com/victoria-monet-frequency-of-love-tour-seattle-washington-12-14-2026/event/0F00656ADC9AD2F0",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-14T02:42:17.069Z",
+    "from": 67.6
+   }
   }
  ]
 }
