@@ -23809,6 +23809,236 @@
     "checked": "2026-12-14T02:42:17.069Z",
     "from": 67.6
    }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43777"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47957",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-15",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Mini Music Makers Fall #2 Session",
+   "date": "2026-12-15",
+   "time": "10:00",
+   "url": "https://www.stgpresents.org/events/mini-music-makers-fall-2-session/",
+   "type": "arts"
+  },
+  {
+   "venue": "Kerry Hall",
+   "title": "Kerry Hall Fiber Club",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "url": "https://www.stgpresents.org/events/kerry-hall-fiber-club/",
+   "type": "arts"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-15",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Screen Printing Open Session",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://link.dice.fm/Eb346a67f4f2",
+   "type": "community",
+   "end": "20:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-15",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "18:01:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-15",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "18:21:00"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Weep Wave • Tumors // Live Band In Seattle Taping!",
+   "date": "2026-12-15",
+   "time": "18:00",
+   "url": "https://centralsaloon.com/events/band-in-seattle-season-12-8/",
+   "type": "concert"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Robert Glasper: Early Show (21+ Event)",
+   "date": "2026-12-15",
+   "time": "18:00:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "date": "2026-12-15",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "movie": true,
+   "end": "19:12:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "The Godfather Coda: The Death of Michael Corleone",
+   "date": "2026-12-15",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone",
+   "end": "20:38:00"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Raised By TV Events Presents: all ages Christmas Films Trilogy Trivia Night",
+   "date": "2026-12-15",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/raised-by-tv-events-presents-clock-out-lounge-tickets/14375814",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:11.069Z",
+    "from": 11.3
+   }
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200055/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "KARAOKE",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://www.elcorazonseattle.com/shows/karaoke-15-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "EgoPump, Hollow Bodies, Good Grief",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ae8336d1f1de20001da4464",
+   "end": "22:00",
+   "type": "concert"
+  },
+  {
+   "venue": "The Black Lodge",
+   "title": "9Million & Graham Hunt",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6a7a6db4fe2c01000119cae6",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Scrambler Jam!",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/scrambler-jam-chop-suey-tickets/14087354",
+   "type": "concert"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Hidden Track: Mx'ed Nuts",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/H82022b2578c",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-15",
+   "time": "19:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "21:22:00"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "Spanish Harlem Orchestra Salsa Navidad",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8844",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Findings Night with Jocelyn R.C.",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/findings-night-jocelyn-r-c/",
+   "type": "arts"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Last Minute Maybes x Church of Brunch x Meredith Smith | A Benefit Show for Ballard Solidarity (partially seated)",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "url": "https://app.opendate.io/e/last-minute-maybes-x-church-of-brunch-x-meredith-smith-a-benefit-show-for-ballard-solidarity-partially-seated-december-15-2026-794012",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-15",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "21:37:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Spell Slayers Live | Magic: The Gathering Commander with Bosco, Irene the Alien, Ify Nwadiwe, Midori Monet",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-commander-with-bosco-irene-the-alien-ify-nwadiwe-midori-monet-15-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Robert Glasper: Late Show (21+ Event)",
+   "date": "2026-12-15",
+   "time": "21:30:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
   }
  ]
 }
