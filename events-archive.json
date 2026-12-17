@@ -24039,6 +24039,281 @@
    "time": "21:30:00",
    "url": "http://nectarlounge.com/",
    "type": "concert"
+  },
+  {
+   "venue": "Pacific Science Center",
+   "title": "Laser Winter Wonderland",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://pacificsciencecenter.org/events/laser-winter-wonderland/"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43778"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-16",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47958",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "The Loom",
+   "date": "2026-12-16",
+   "time": "10:00",
+   "url": "https://pioneersquare.org/our-events/the-loom/",
+   "type": "community"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-16",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-16",
+   "time": "16:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:37:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-16",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "18:21:00"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Home for the Holidays",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://link.dice.fm/t1ba288ee124",
+   "type": "concert",
+   "end": "22:00:00",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "movie": true,
+   "end": "19:12:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "The Godfather",
+   "date": "2026-12-16",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather",
+   "end": "20:55:00"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "TV Star • 44Go // Band In Seattle – Live Taping!",
+   "date": "2026-12-16",
+   "time": "18:30",
+   "url": "https://centralsaloon.com/events/tv-star-44go-live-band-in-seattle-taping/",
+   "type": "concert"
+  },
+  {
+   "venue": "Showbox at the Market",
+   "title": "Dead Poet Society x Honey Revenge with HUNNY, Broadside",
+   "date": "2026-12-16",
+   "time": "18:30:00",
+   "url": "https://www.axs.com/events/1536062/dead-poet-society-x-honey-revenge-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200056/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "Swervedriver",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/swervedriver-tickets-1443845",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Tending the Altar | Oracles & Archetypes",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://pioneersquare.org/our-events/tending-the-altar-oracles-archetypes/",
+   "type": "community"
+  },
+  {
+   "venue": "The Black Lodge",
+   "title": "Tracey Nelson",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "url": "https://dice.fm/event/6ace9849f509100001e3fc1a",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Westside Boogie - Ages 21+",
+   "date": "2026-12-16",
+   "time": "19:00:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "Spanish Harlem Orchestra Salsa Navidad",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8844",
+   "type": "concert"
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "Year in Review 2026",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://townhallseattle.org/event/year-in-review-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Cascadia Big Band Christmas Show",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/187351041/cascadia-big-band-christmas-show",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "21:37:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available & Best Availability",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47387",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-16",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Club Kid",
+   "date": "2026-12-16",
+   "time": "19:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/club-kid",
+   "movie": true,
+   "end": "21:46:00"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Spell Slayers Live | Magic: The Gathering with Bosco, Irene the Alien, Maldhound, Jane Don't",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://calendar.thecrocodile.com/shows/spell-slayers-live-magic-the-gathering-with-bosco-irene-the-alien-maldhound-jane-don-t-16-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Sold Out! JD McPherson - Socks: A Rock N’ Roll Christmas Tour",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://app.opendate.io/e/sold-out-jd-mcpherson-socks-a-rock-n-roll-christmas-tour-december-16-2026-761631",
+   "type": "concert"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "A Holiday Spectacular: Mitch and his Merry Melody Makers, Buddy Jolly",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6aa1cc9b3ba22a0001969125",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Criminal Presents: Don't Worry with Phoebe Judge",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/criminal-presents-dont-worry-with-phoebe-seattle-washington-12-16-2026/event/0F006531E08C13E3",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:21:11.966Z",
+    "from": 61.6
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Mikey Flores, The Prince On, Happy Feather, Rose Winter",
+   "date": "2026-12-16",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/mikey-flores-the-prince-on-chop-suey-tickets/14415234",
+   "type": "concert",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:14.895Z",
+    "from": 15.47
+   }
   }
  ]
 }
