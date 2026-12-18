@@ -863,7 +863,7 @@
       color: '#e98597',
       url: 'https://www.ste-michelle.com/visit-us/summer-concerts',
       icon: 'marks/venues/ste-michelle.com.png',
-      tm: { id: 'KovZpZAFkkJA', match: 'ste. michelle', fallbackUrl: 'https://www.ste-michelle.com/visit-us/summer-concerts', exclude: /\bparking\b|\btours?\b|season (?:tickets?|pass)|membership|club (?:level|seating)/i },
+      tm: { id: 'KovZpZAFkkJA', match: 'michelle', fallbackUrl: 'https://www.ste-michelle.com/visit-us/summer-concerts', exclude: /\bparking\b|\btours?\b|season (?:tickets?|pass)|membership|club (?:level|seating)/i },
     },
     'Muckleshoot Casino': { // Auburn — the casino's events center
       geo: [47.29033, -122.19559],
