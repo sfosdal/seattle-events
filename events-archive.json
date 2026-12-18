@@ -24314,6 +24314,359 @@
     "checked": "2026-12-15T06:41:14.895Z",
     "from": 15.47
    }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43779"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47959",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-17",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Pop-Up Ice Skating Rink at Occidental Square",
+   "date": "2026-12-17",
+   "time": "12:00",
+   "url": "https://pioneersquare.org/our-events/pop-up-ice-skating-rink-at-occidental-square/",
+   "type": "community"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-17",
+   "time": "13:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-17",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "17:36:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-17",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "18:15:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-17",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:22:00"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Third Thursday: Life Drawing Session",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "url": "https://pioneersquare.org/our-events/third-thursday-life-drawing-session-3/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Cameron Winter at Carnegie Hall",
+   "date": "2026-12-17",
+   "time": "18:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall",
+   "movie": true,
+   "end": "19:12:00"
+  },
+  {
+   "venue": "Rabbit Box",
+   "title": "Alistair Ogden, Jenna Nobs",
+   "date": "2026-12-17",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/alistair-ogden-jenna-nobs-the-rabbit-box-tickets/14909473",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:16.629Z",
+    "from": 32.3
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-17",
+   "time": "18:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "22:00:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200057/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Neumos",
+   "title": "Takuya Nakamura",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.neumos.com/events/detail/takuya-nakamura-tickets-1601822",
+   "type": "concert"
+  },
+  {
+   "venue": "Barboza",
+   "title": "EseBree",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://www.thebarboza.com/events/detail/esebree-tickets-1696811",
+   "type": "concert"
+  },
+  {
+   "venue": "Central Saloon",
+   "title": "Dust Mice + Special Guests",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "url": "https://centralsaloon.com/events/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Crocodile",
+   "title": "Mohanad Elshieky: Green Books",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mohanad-elshieky-green-books-the-crocodile-tickets/14768543",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:43:05.674Z",
+    "from": 43.59
+   }
+  },
+  {
+   "venue": "Alaska Airlines Arena",
+   "title": "Washington Huskies Womens Basketball vs. Santa Clara Broncos Womens Basketball",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://gohuskies.com/",
+   "type": "sports"
+  },
+  {
+   "venue": "Nectar Lounge",
+   "title": "Cascadia Winter Solstice Thursday - Ages 21+",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "http://nectarlounge.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Vera Project",
+   "title": "Rascal Rae, Sugarpea, Maestro",
+   "date": "2026-12-17",
+   "time": "19:00:00",
+   "url": "https://link.dice.fm/m47d719eece1",
+   "type": "concert",
+   "end": "23:00:00"
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "David Marriott",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/mnljy9prmd393lt-6bsrx-kwk7l-7mkjh-pnhfw-a3xtn-h9zwp-tzj6l-58enz-jbad7",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "David Benoit Christmas Tribute to Charlie Brown with Special Guest Courtney Fortune",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8842",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Home for the Holidays: Critical Mass Big Band w/Danny Quintero & Sugartime Trio",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.strangertickets.com/events/188124773/home-for-the-holidays-critical-mass-big-band-w-danny-quintero-sugartime-trio",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "The Home Team - 10 Year Anniversary",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://www.elcorazonseattle.com/shows/the-home-team-17-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Betsy Olson Band x Grant Steele x Hank Lemon",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "url": "https://app.opendate.io/e/betsy-olson-band-x-grant-steele-x-hank-lemon-december-17-2026-799658",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Bupp! Gameshow Night!",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/bupp-gameshow-night-chop-suey-tickets/14408404",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:18.389Z",
+    "from": 14.99
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "21:37:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Insider Tour Add-On Available & Best Availability",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Staged Reading: Thornton Wilder's The Long Christmas Dinner",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/events/special-events/long-christmas-dinner",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51903"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-17",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Town Hall Seattle",
+   "title": "The Moth GrandSLAM (Sold Out)",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://townhallseattle.org/event/the-moth-grandslam-3/",
+   "type": "arts"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "BASIC, Kinski",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6a5a89a106dbed0001bb5f36",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "'kristin Key's Chosen Family Christmas",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/kristin-keys-chosen-family-christmas-seattle-washington-12-17-2026/event/0F00652FE739C707",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T07:28:31.519Z",
+    "from": 48.6
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Ruby Mimosa Presents: BurlesKaraoke",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/ruby-mimosa-presents-burleskaraoke-clock-out-lounge-tickets/14434744",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-15T06:41:20.259Z",
+    "from": 27.75
+   }
+  },
+  {
+   "venue": "El Corazon",
+   "title": "The Home Team w/ Instant Crush",
+   "date": "2026-12-17",
+   "time": "20:00:00",
+   "url": "https://www.elcorazonseattle.com/",
+   "type": "concert"
+  },
+  {
+   "venue": "Substation",
+   "title": "Austeria",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "url": "https://www.eventbrite.com/e/austeria-tickets-1988857617673",
+   "type": "concert"
+  },
+  {
+   "venue": "Trinity Nightclub",
+   "title": "Y2K Thursdays At Trinity- Seattle’s #1 Thursday Night Party",
+   "date": "2026-12-17",
+   "time": "22:00",
+   "url": "https://www.eventbrite.com/e/y2k-thursdays-at-trinity-seattles-1-thursday-night-party-tickets-2000110662834",
+   "type": "concert"
   }
  ]
 }
