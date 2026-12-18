@@ -147,6 +147,7 @@
       cssVar: '--v-seactr',
       color: '#6a72e6',
       url: 'https://www.seattlecenter.com/events/event-calendar',
+      tm: { id: 'KovZpZAFkktA,KovZpZAFFJeA,KovZpZAdAnkA,Z7r9jZaAZQ,KovZ917ANex,ZFr9jZekdA,KovZpZA1tJtA,KovZpZA1tnIA', match: '', fallbackUrl: 'https://www.seattlecenter.com/events/event-calendar', secondary: true },
       icon: 'marks/venues/seattlecenter.com-logobug.png',
     },
     'McCaw Hall': {
@@ -156,6 +157,7 @@
       cssVar: '--v-mccaw',
       color: '#d158a7',
       url: 'https://www.mccawhall.com/events',
+      tm: { id: 'KovZpa34ne', match: 'mccaw', fallbackUrl: 'https://www.mccawhall.com/events', secondary: true },
     },
     'Seattle Rep': {
       geo: [47.62393, -122.3536],
@@ -164,6 +166,7 @@
       cssVar: '--v-rep',
       color: '#f0827a',
       url: 'https://www.seattlerep.org/plays/calendar',
+      tm: { id: 'KovZpZAaIAvA,KovZpZA7eJFA', match: '', fallbackUrl: 'https://www.seattlerep.org/plays/calendar', secondary: true },
       icon: 'marks/venues/seattlerep.org.png',
     },
     MoPOP: {
@@ -189,6 +192,7 @@
       cssVar: '--v-cornish',
       color: '#3ecf97',
       url: 'https://www.seattlecenter.com/events/event-calendar?cats=173',
+      tm: { id: 'KovZpaGjHe', match: 'cornish', fallbackUrl: 'https://www.seattlecenter.com/events/event-calendar?cats=173', secondary: true },
       icon: 'marks/venues/cornish.edu.png',
     },
     'SIFF Cinema Uptown': {
@@ -225,6 +229,7 @@
       cssVar: '--v-pacsci',
       color: '#62b8f7',
       url: 'https://pacificsciencecenter.org/events/',
+      tm: { id: 'KovZpZAFFJAA', match: 'science center', fallbackUrl: 'https://pacificsciencecenter.org/events/', secondary: true },
     },
     'The Vera Project': {
       geo: [47.6231, -122.35388],
@@ -233,6 +238,7 @@
       cssVar: '--v-vera',
       color: '#a26be6',
       url: 'https://theveraproject.org/events/',
+      tm: { id: 'KovZpZAFIaIA', match: 'vera', fallbackUrl: 'https://theveraproject.org/events/', secondary: true },
       icon: 'marks/venues/theveraproject.org.png',
     },
     'On the Boards': {
@@ -242,6 +248,7 @@
       cssVar: '--v-otb',
       color: '#e07ae0',
       url: 'https://ontheboards.org/events',
+      tm: { id: 'KovZpZA1tnnA', match: 'boards', fallbackUrl: 'https://ontheboards.org/events', secondary: true },
       icon: 'marks/venues/ontheboards.org.png',
     },
     KEXP: {
@@ -285,6 +292,7 @@
       cssVar: '--v-husky',
       color: '#c4a0f0',
       url: 'https://gohuskies.com/sports/football/schedule',
+      tm: { id: 'KovZpZAaIJtA', match: 'husky', fallbackUrl: 'https://gohuskies.com/sports/football/schedule', secondary: true },
       icon: 'marks/venues/gohuskies.com.png',
     },
     'Convention Center': {
@@ -294,9 +302,11 @@
       cssVar: '--v-scc',
       color: '#7fa7cc',
       url: 'https://seattlecc.com/upcoming-events/',
+      tm: { id: 'KovZ917AcnU,KovZ917AYG5,KovZ917ALLe', match: '', fallbackUrl: 'https://seattlecc.com/upcoming-events/', secondary: true },
     },
     'Starfire Stadium': {
       url: 'https://www.starfiresports.com/events/',
+      tm: { id: 'KovZpapC8e,Za5ju3rKuqZyTRkCZhqk-tJouqkmkhqe', match: '', fallbackUrl: 'https://www.starfiresports.com/events/', secondary: true },
       geo: [47.47009, -122.24938],
       capacity: 4500,
       area: 'town',
@@ -320,6 +330,7 @@
       cssVar: '--v-showbox',
       color: '#e8c45a',
       url: 'https://www.showboxpresents.com/events',
+      tm: { id: 'KovZpZAEknlA', match: 'showbox', fallbackUrl: 'https://www.showboxpresents.com/events', secondary: true },
       icon: 'marks/venues/showboxpresents.com.png',
     },
     'Showbox SoDo': {
@@ -329,6 +340,7 @@
       cssVar: '--v-sodo',
       color: '#aab8d6',
       url: 'https://www.showboxpresents.com/events',
+      tm: { id: 'KovZpa6Mee,KovZpZAE777A,KovZpZAJvEJA', match: '', fallbackUrl: 'https://www.showboxpresents.com/events', secondary: true },
       icon: 'marks/venues/showboxpresents.com.png',
     },
     'The Crocodile': {
@@ -932,6 +944,7 @@
       cssVar: '--v-chbp',
       color: '#a6b85a',
       url: 'https://www.capitolhillblockparty.com/artists',
+      tm: { id: 'Z7r9jZadpj', match: '', fallbackUrl: 'https://www.capitolhillblockparty.com/artists', secondary: true },
       icon: 'marks/venues/capitolhillblockparty.com.png',
     },
     // --- On DICE (2026-11-03, Steve: "add all dice venues in cities/neighborhoods covered"): every venue on DICE's Seattle city page inside the map, read from its public DICE venue page ---
