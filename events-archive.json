@@ -26093,6 +26093,186 @@
    "time": "22:00:00",
    "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/14002324",
    "type": "concert"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43783"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47963",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Aqualizer",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-21",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47393",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-21",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "18:45:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-21",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-21",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "18:15:00"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "South Hudson Music Project Presents: A Charlie Brown Xmas",
+   "date": "2026-12-21",
+   "time": "16:00",
+   "url": "https://www.strangertickets.com/events/186963241/south-hudson-music-project-presents-a-charlie-brown-xmas",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-21",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "18:21:00"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Raised By TV Events Presents: all ages The Office Trivia Night",
+   "date": "2026-12-21",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/raised-by-tv-events-presents-clock-out-lounge-tickets/14438894",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T08:25:53.196Z",
+    "from": 11.82
+   }
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Tractor Square Dance! Gabe Morehouse and Friends w/ Alex Douglass calling",
+   "date": "2026-12-21",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/tractor-square-dance-gabe-morehouse-tractor-tickets/15014513",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "South Hudson Music Project Presents: A Charlie Brown Xmas",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://www.strangertickets.com/events/189869299/south-hudson-music-project-presents-a-charlie-brown-xmas",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-seattle-washington-12-21-2026/event/0F0064E2CDA5B06C",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T20:56:30.252Z",
+    "from": 42.6
+   }
+  },
+  {
+   "venue": "Seattle Jazz Fellowship",
+   "title": "Fellowship Jam Session",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "url": "https://seattlejazzfellowship.org/events/fellowship-jam-session-wd2l6-yynsx-r7xsj-rne75-nfkxk-nj5nl-tp43f-tdhz8-lfbgh",
+   "type": "concert"
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "David Benoit Christmas Tribute to Charlie Brown with Special Guest Courtney Fortune",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8842",
+   "type": "concert"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "21:52:00"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol: Feast of the Long Night!",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-feast-of-the-long-night"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-21",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47394",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-21",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-21-2026/event/0F006532B8EDBCA6",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "6pm Preshow Talkback Upgrade",
+   "date": "2026-12-21",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/6pm-preshow-talkback-upgrade-seattle-washington-12-21-2026/event/0F006532D384E8AF",
+   "tickets": {
+    "box": 0,
+    "resale": 0,
+    "checked": "2026-12-20T20:56:55.562Z"
+   },
+   "soldOut": true
   }
  ]
 }
