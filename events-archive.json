@@ -26273,6 +26273,316 @@
     "checked": "2026-12-20T20:56:55.562Z"
    },
    "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43784"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47964",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Jazz Jam — Seattle's longest-running jazz night",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-22",
+   "time": "10:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-22",
+   "time": "10:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51763"
+  },
+  {
+   "venue": "Tacoma Dome",
+   "title": "Hams for the Holidays",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "url": "https://www.tacomadome.org/events/detail/hams-for-the-holidays-2026",
+   "type": "concert"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Best Availability",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51764"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47395",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-22",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-22",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "18:45:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-22",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "18:15:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-22",
+   "time": "16:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "18:22:00"
+  },
+  {
+   "venue": "Husky Stadium",
+   "title": "Washington Huskies vs Arizona State Sun Devils",
+   "date": "2026-12-22",
+   "time": "17:30:00",
+   "url": "https://gohuskies.com/sports/football/schedule",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "ESPN"
+    ]
+   }
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Kraken vs. San Jose Sharks",
+   "date": "2026-12-22",
+   "time": "18:40:00",
+   "url": "https://www.ticketmaster.com/seattle-kraken-vs-san-jose-sharks-seattle-washington-12-22-2026/event/0F0064C4A099A2F2",
+   "type": "sports",
+   "watch": {
+    "tv": [
+     "SN",
+     "SN360",
+     "Prime Video",
+     "KONG"
+    ]
+   },
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:50:40.779Z",
+    "from": 89.84
+   }
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200058/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Fresh Ears Featuring the Nate Wuethrich Quartet",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.strangertickets.com/events/186981313/fresh-ears-featuring-the-nate-wuethrich-quartet",
+   "type": "concert"
+  },
+  {
+   "venue": "El Corazon",
+   "title": "KARAOKE",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.elcorazonseattle.com/shows/karaoke-22-dec",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-seattle-washington-12-22-2026/event/0F0064E2CDAAB071",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:03:02.805Z",
+    "from": 42.6
+   }
+  },
+  {
+   "venue": "Chop Suey",
+   "title": "Home For The Holidays VI",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/home-for-the-holidays-vi-chop-suey-tickets/14414984",
+   "type": "concert",
+   "status": "cancelled",
+   "statusSince": "2026-12-22T20:29:41.398Z",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T08:52:22.708Z",
+    "from": 19.31
+   }
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Tuesdays With Kev- Gremlins (free movie night)",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/tuesdays-with-kev-gremlins-clock-out-lounge-tickets/14411804",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:20:54.700Z",
+    "from": 0
+   }
+  },
+  {
+   "venue": "Jazz Alley",
+   "title": "David Benoit Christmas Tribute to Charlie Brown with Special Guest Courtney Fortune",
+   "date": "2026-12-22",
+   "time": "19:30",
+   "url": "https://www.jazzalley.com/www-home/artist.jsp?shownum=8842",
+   "type": "concert"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-22-2026/event/0F00651CD99F3760",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:39:37.668Z",
+    "from": 165.6
+   }
+  },
+  {
+   "venue": "Tractor Tavern",
+   "title": "Magic Theater Presents: Eyes Wide Shut",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.ticketweb.com/event/magic-theater-presents-eyes-wide-tractor-tickets/14335094"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "21:21:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-22",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47396",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-22-2026/event/0F006532B8F2BCAE",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "6pm Preshow Talkback Upgrade",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/6pm-preshow-talkback-upgrade-seattle-washington-12-22-2026/event/0F006532D389E8BA",
+   "tickets": {
+    "box": 131,
+    "resale": 0,
+    "checked": "2026-12-19T01:14:16.289Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-22",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
   }
  ]
 }
