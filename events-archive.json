@@ -26583,6 +26583,292 @@
    "time": "20:00:00",
    "url": "https://acttheatre.org/",
    "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43785"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47965",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-23",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-23",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51765"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-23-2026/event/0F00651CD9A43774",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:24:04.626Z",
+    "from": 240.6
+   }
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-23",
+   "time": "13:00:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong: Open Captioning",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47397",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-23",
+   "time": "14:00:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-23",
+   "time": "15:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-23",
+   "time": "15:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51766"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-23",
+   "time": "15:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "18:45:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-23",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "17:52:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-23",
+   "time": "15:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "18:15:00"
+  },
+  {
+   "venue": "Around Pioneer Square",
+   "title": "Live Music: The Dickens Carolers",
+   "date": "2026-12-23",
+   "time": "16:00",
+   "url": "https://pioneersquare.org/our-events/live-music-the-dickens-carolers/",
+   "type": "community"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-23",
+   "time": "16:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "18:21:00"
+  },
+  {
+   "venue": "Royal Room",
+   "title": "Holiday Hump-day POP Singalong",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://www.strangertickets.com/events/189483944/holiday-hump-day-pop-singalong",
+   "type": "concert"
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-23",
+   "time": "18:30:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "url": "https://thetripledoor.net/event/6699690/776200059/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Climate Pledge Arena",
+   "title": "Seattle Torrent vs. Boston Fleet",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/seattle-torrent-vs-boston-fleet-seattle-washington-12-23-2026/event/0F00653DCD23C7D7",
+   "type": "sports",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:51:00.950Z",
+    "from": 34.2
+   }
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-23",
+   "time": "19:00:00",
+   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-seattle-washington-12-23-2026/event/0F0064E2CDB0B0D9",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:11:45.101Z",
+    "from": 42.6
+   }
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-23-2026/event/0F00651CD9A93787",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-19T21:24:24.673Z",
+    "from": 240.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Minotaur",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.siff.net/cinema/in-theaters/minotaur",
+   "movie": true,
+   "end": "21:52:00"
+  },
+  {
+   "venue": "Seattle Rep",
+   "title": "Peter Pan Goes Wrong",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
+   "type": "arts",
+   "soldOut": true
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51908"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-23",
+   "time": "19:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51274",
+   "type": "arts"
+  },
+  {
+   "venue": "Sunset Tavern",
+   "title": "Origami Ghosts, TRIPE, Auntie Death",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "url": "https://dice.fm/event/6b00df458d6c820001b78552",
+   "end": "23:00",
+   "type": "concert"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "Lucy Darling Of The Holidays",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/lucy-darling-of-the-holidays-seattle-washington-12-23-2026/event/0F006532B8F7BCB8",
+   "type": "arts"
+  },
+  {
+   "venue": "Neptune Theatre",
+   "title": "6pm Preshow Talkback Upgrade",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketmaster.com/6pm-preshow-talkback-upgrade-seattle-washington-12-23-2026/event/0F006532D38EE8C8",
+   "tickets": {
+    "box": 138,
+    "resale": 0,
+    "checked": "2026-12-20T21:12:08.074Z",
+    "from": 50
+   }
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Clock-Out Lounge",
+   "title": "Clock-Out Lounge Presents: Collide-O-Scope Xmess 2026",
+   "date": "2026-12-23",
+   "time": "20:00:00",
+   "url": "https://www.ticketweb.com/event/clock-out-lounge-presents-collide-clock-out-lounge-tickets/14437984",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-22T23:19:35.828Z",
+    "from": 20.03
+   }
   }
  ]
 }
