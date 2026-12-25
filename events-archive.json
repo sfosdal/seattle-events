@@ -26869,6 +26869,164 @@
     "checked": "2026-12-22T23:19:35.828Z",
     "from": 20.03
    }
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "2026 Seattle Christmas Market",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43786"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Winterfest Train and Village",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47966",
+   "free": true,
+   "type": "community"
+  },
+  {
+   "venue": "Owl 'n Thistle",
+   "title": "Danny Godinez",
+   "date": "2026-12-24",
+   "time": "",
+   "url": "https://owlnthistle.com/live-music-schedule",
+   "type": "concert"
+  },
+  {
+   "venue": "Children's Theatre",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-24",
+   "time": "11:00:00",
+   "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "Chicka Chicka Boom Boom: The Holiday Show",
+   "date": "2026-12-24",
+   "time": "11:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51767"
+  },
+  {
+   "venue": "McCaw Hall",
+   "title": "George Balanchine’s The Nutcracker 2026",
+   "date": "2026-12-24",
+   "time": "12:30:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x51275",
+   "type": "arts"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "All of a Sudden",
+   "date": "2026-12-24",
+   "time": "12:45:00",
+   "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden",
+   "movie": true,
+   "end": "16:00:00"
+  },
+  {
+   "venue": "Paramount Theatre",
+   "title": "Disney's Beauty and the Beast (Touring)",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-24-2026/event/0F00651CD9AD3792",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-23T09:44:56.498Z",
+    "from": 154.6
+   }
+  },
+  {
+   "venue": "5th Avenue Theatre",
+   "title": "The Wizard of Oz - Musical",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.5thavenue.org/"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Behemoth!",
+   "date": "2026-12-24",
+   "time": "13:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/behemoth",
+   "movie": true,
+   "end": "15:07:00"
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "Elsinore",
+   "date": "2026-12-24",
+   "time": "13:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/elsinore",
+   "movie": true,
+   "end": "15:06:00"
+  },
+  {
+   "venue": "SIFF Cinema Downtown",
+   "title": "Dune: Part Three",
+   "date": "2026-12-24",
+   "time": "13:15:00",
+   "url": "https://www.siff.net/cinema/in-theaters/dune-part-three",
+   "movie": true,
+   "end": "15:45:00"
+  },
+  {
+   "venue": "ACT Theatre",
+   "title": "Dina Martina",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://acttheatre.org/",
+   "type": "arts"
+  },
+  {
+   "venue": "Seattle Center",
+   "title": "A Klingon Christmas Carol",
+   "date": "2026-12-24",
+   "time": "14:00:00",
+   "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51909"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-24",
+   "time": "15:00",
+   "url": "https://thetripledoor.net/event/6699699/776200153/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
+  },
+  {
+   "venue": "Moore Theatre",
+   "title": "The Jinkx & DeLa Holiday Show",
+   "date": "2026-12-24",
+   "time": "17:00:00",
+   "url": "https://www.ticketmaster.com/the-jinkx-dela-holiday-show-seattle-washington-12-24-2026/event/0F0064E2CDB6B0E7",
+   "type": "arts",
+   "tickets": {
+    "box": null,
+    "resale": 0,
+    "checked": "2026-12-20T21:15:09.064Z",
+    "from": 42.6
+   }
+  },
+  {
+   "venue": "SIFF Cinema Uptown",
+   "title": "The Debut",
+   "date": "2026-12-24",
+   "time": "17:00:00",
+   "url": "https://www.siff.net/cinema/in-theaters/the-debut",
+   "movie": true,
+   "end": "18:45:00"
+  },
+  {
+   "venue": "Triple Door",
+   "title": "Land of the Sweets: The Burlesque Nutcracker",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "url": "https://thetripledoor.net/event/6699700/776200156/land-of-the-sweets-the-burlesque-nutcracker",
+   "type": "concert"
   }
  ]
 }
